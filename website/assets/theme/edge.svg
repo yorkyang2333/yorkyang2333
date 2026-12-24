@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 35" width="640" height="35">
+  <filter id="warp"><feTurbulence type="fractalNoise" baseFrequency=".075 .45" numOctaves="4" result="n" stitchTiles="stitch"/><feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <path fill="#e6dac8" d="M-10 16 82 8l91 9 87-6 99 13 93-9 38 4 53-9 108 6v28H-10Z" filter="url(#warp)"/>
+</svg>

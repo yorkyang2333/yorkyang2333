@@ -1,0 +1,54 @@
+name: Publish profile site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - website/**
+      - Dockerfile
+      - .dockerignore
+      - deploy/nginx.conf
+      - .github/workflows/publish-site.yml
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: publish-profile-site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IMAGE: ghcr.io/${{ github.repository_owner }}/profile-site
+    steps:
+      # A statistics update pushes a newer commit than the caller's github.sha.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Check the site on the runner
+        run: |
+          docker build -t profile-check .
+          docker run -d --name profile-check -p 127.0.0.1:18083:8080 profile-check
+          trap 'docker rm -f profile-check' EXIT
+          curl -fsS --retry 6 --retry-delay 1 --retry-all-errors http://127.0.0.1:18083/ | grep -F 'id="projects"'
+          curl -fsS http://127.0.0.1:18083/assets/generated/profile-details.svg -o /dev/null
+
+      - name: Publish the current main revision for both architectures
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker buildx create --driver docker-container --use
+          revision="$(git rev-parse HEAD)"
+          docker buildx build --platform linux/amd64,linux/arm64 \
+            --label "org.opencontainers.image.revision=$revision" \
+            --tag "$IMAGE:sha-$revision" --tag "$IMAGE:latest" --push .

@@ -1,0 +1,6 @@
+services:
+  profile-site:
+    image: ghcr.io/yorkyang2333/profile-site:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18083:8080"

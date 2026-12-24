@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-statistics
@@ -15,6 +15,10 @@ concurrency:
 
 jobs:
   synchronize:
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -41,10 +45,10 @@ jobs:
           cp profile-summary-card-output/radical/2-most-commit-language.svg website/assets/generated/most-commit-language.svg
           cp profile-summary-card-output/radical/3-stats.svg website/assets/generated/stats.svg
           cp profile-summary-card-output/radical/4-productive-time.svg website/assets/generated/productive-time.svg
-          # Keep the dossier identity aligned with the public GitHub handle.
-          sed -i 's/York Yang/yorkyang2333/g; s/YORK YANG/YORKYANG2333/g' website/assets/generated/*.svg
+          sed -i -f .github/profile-stats.sed website/assets/generated/*.svg
 
       - name: Commit refreshed statistics
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -52,3 +56,12 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "chore(profile): refresh GitHub statistics"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: synchronize
+    if: needs.synchronize.outputs.changed == 'true'
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/publish-site.yml

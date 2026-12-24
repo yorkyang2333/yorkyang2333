@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="336" viewBox="0 0 1120 336" fill="none" stroke="#392e32" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v5" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="engrave" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <path d="M0 0v3" stroke-width=".8"/>
+    </pattern>
+    <g id="star" fill="#a32d41" stroke="none"><path d="M0-13Q1-1 8 0 1 2 0 13-1 1-8 0-1-1 0-13"/></g>
+    <path id="tick" d="M0-125v12m6.5-11v4m6.5-4v5m6.5-4v5m6.5-4v5" stroke-width="1"/>
+    <g id="arc"><use href="#tick"/><use href="#tick" transform="rotate(15)"/><use href="#tick" transform="rotate(30)"/><use href="#tick" transform="rotate(45)"/><use href="#tick" transform="rotate(60)"/><use href="#tick" transform="rotate(75)"/></g>
+    <g id="spoke">
+      <path d="M0-92-10-33 0-40 10-33Z" fill="#f4ede1"/>
+      <path d="M0-92v52l10 7Z" fill="url(#engrave)"/>
+      <path d="M0-93v-40" stroke-width=".9"/>
+      <path d="m0-146 4 9-4 8-4-8z" fill="#392e32"/>
+    </g>
+    <g id="letter">
+      <path d="M0 0h134l20 19v45H0Z" fill="#f8f0e4"/>
+      <path d="M5 64v4h153V24l-4-5v45zM134 0v19h20" fill="url(#hatch)"/>
+      <path d="M8 9h86m7 0h6M8 49h115m4 0h12M8 55h99m7 0h18" stroke-width="1"/>
+      <path d="m139 26 6 6-6 6-6-6z" fill="#b05262" stroke-width=".6"/>
+    </g>
+    <g id="route">
+      <path d="M0 0h40c37 0 25 74 72 74h31" stroke="#9f3a51"/>
+      <path d="m136 70 9 4-9 4" stroke="#9f3a51"/>
+      <circle r="3.5" fill="#d38a98" stroke="#9f3a51"/>
+    </g>
+    <g id="sky">
+      <rect width="207" height="125" fill="#fbf5ea"/>
+      <path d="M0 0h207v38c-29-16-38 15-70 7S83 25 41 40Q24 48 0 35Z" fill="url(#engrave)" stroke="none"/>
+      <circle cx="135" cy="44" r="21" fill="#e6a0ac" stroke="#883546" stroke-width="1"/>
+      <path d="M2 46h20m2 0h23m42-12h39m-21 5h25m15 14h37M12 57h49m13 0h8" stroke-width="1"/>
+      <path d="m0 84 28-20 14 1 31-22 29 28 11 1 14 14 46-33 34 20v52H0Z" fill="#e9e1d4"/>
+      <path d="m73 43-15 33 19-14-5 18 13-13 9 11 8-7zm100 10-13 24 16-9-4 18 20-22z" fill="url(#hatch)" stroke-width=".8"/>
+      <path d="M0 75q59-17 95 9t112-11v52H0Z" fill="url(#engrave)"/>
+      <path d="M0 97q50-25 98-3t109-8v39H0Z" fill="#534449"/>
+      <path d="M10 102h187v15H10z" stroke="#f4ece0" stroke-width=".8"/>
+      <path d="M17 109h50m4 0h27m4 0h21m60-2 3 5 3-5" stroke="#f4ece0" stroke-width="1.5"/>
+      <path d="M12 19h20m11-3q5 0 7 4 3-5 8-5m4 9q4 0 6 3 2-4 6-4"/>
+    </g>
+  </defs>
+
+  <!-- Script folios and three paths into the astrolabe. -->
+  <path d="M7 169h1106M560 5v326" stroke-width=".7" stroke-dasharray="2 6" opacity=".6"/>
+  <use href="#letter" x="76" y="39" transform="rotate(-5 153 71)"/>
+  <use href="#letter" x="63" y="135"/>
+  <use href="#letter" x="76" y="229" transform="rotate(5 153 261)"/>
+  <g fill="#392e32" stroke="none" font-family="Georgia,serif" font-size="21" font-style="italic">
+    <text x="93" y="78" transform="rotate(-5 153 71)">KiriKiri2</text>
+    <text x="78" y="175">ONScripter</text>
+    <text x="93" y="269" transform="rotate(5 153 261)">Siglus</text>
+  </g>
+  <use href="#route" transform="translate(251 70)"/>
+  <use href="#route" transform="translate(251 268) scale(1 -1)"/>
+  <path d="M240 169h155m-9-5 10 5-10 5" stroke="#9f3a51"/>
+  <circle cx="240" cy="169" r="3.5" fill="#d38a98" stroke="#9f3a51"/>
+  <g transform="translate(560 169)">
+    <circle r="150" stroke-width=".8" stroke-dasharray="1 6"/>
+    <circle r="126" stroke-width="2.3"/><circle r="115" stroke-width=".8"/>
+    <circle r="102" fill="#f3eadb"/>
+    <circle r="98" stroke-width=".7"/><circle r="74" stroke-width=".8" stroke-dasharray="2 3"/>
+    <use href="#arc"/><use href="#arc" transform="rotate(90)"/><use href="#arc" transform="rotate(180)"/><use href="#arc" transform="rotate(270)"/>
+    <g stroke-width="1">
+      <rect width="144" height="144" x="-72" y="-72" transform="rotate(45)"/>
+      <rect width="144" height="144" x="-72" y="-72"/>
+      <circle cx="0" cy="-61" r="42"/><circle cx="0" cy="61" r="42"/>
+      <circle cx="61" r="42"/><circle cx="-61" r="42"/>
+    </g>
+    <use href="#spoke"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(270)"/>
+    <path d="M0-62 38-9 0 62-38-9Z" fill="#f4ddda" stroke-width="2"/>
+    <path d="M0-62-15-9 0 62 14-9Z" fill="#d48695"/>
+    <path d="M-38-9h76L0 10zM0-62v124M-38-9 0 30 38-9" fill="url(#hatch)" stroke-width="1"/>
+    <ellipse rx="159" ry="35" transform="rotate(-24)" stroke="#994454" stroke-width="1.3"/>
+    <circle cx="129" cy="-69" r="6" fill="#b24962"/>
+    <circle cx="-117" cy="74" r="4" fill="#f4ece1"/>
+    <use href="#star" x="-88" y="-92"/><use href="#star" x="83" y="97"/>
+  </g>
+  <path d="M720 169h64m-11-5 11 5-11 5" stroke="#9f3a51"/>
+  <use href="#star" x="302" y="216"/><use href="#star" x="793" y="50"/>
+  <g transform="translate(800 61)">
+    <path d="M10 215q100-6 261-2M29 219h127m40 0h45M118 224h127" stroke-width=".9"/>
+    <path d="M93 150h52l8 48 22 7v4H63v-4l24-7Z" fill="url(#hatch)"/>
+    <path d="M89 170h60M86 195h66m-89 10h112"/>
+    <rect width="237" height="166" rx="7" fill="#48393c" stroke-width="2.5"/>
+    <rect x="6" y="5" width="225" height="143" rx="2" stroke="#f2ead9" stroke-width=".8"/>
+    <use href="#sky" x="15" y="14"/>
+    <circle cx="119" cy="156" r="3" fill="#edb0bd" stroke="none"/>
+    <path d="M-8 213h11m-14 4h62m208-2h37" stroke-width=".8"/>
+    <g transform="translate(191 78)">
+      <rect width="79" height="133" rx="9" fill="#f8f1e3" stroke-width="2"/>
+      <rect x="4" y="4" width="71" height="125" rx="6" fill="#43363b"/>
+      <path d="M31 11h17M30 122h18" stroke="#eaded5" stroke-width="2"/>
+      <use href="#sky" transform="translate(7 45) scale(.314)"/>
+    </g>
+  </g>
+  <g stroke="none" fill="#55383e" font-family="Georgia,serif" font-size="15" letter-spacing="4" text-anchor="middle">
+    <text x="151" y="28">SCRIPTS</text><text x="917" y="302">DESKTOP · MOBILE</text>
+    <rect x="504" y="282" width="112" height="22" fill="#f3ebdf"/><text x="562" y="299">AETHER</text>
+  </g>
+</svg>

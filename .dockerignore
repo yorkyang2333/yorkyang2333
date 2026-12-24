@@ -1,0 +1,11 @@
+**
+!website/*.html
+!website/*.css
+!website/*.js
+!website/assets/characters/*.webp
+!website/assets/official/witch-trial-court.jpg
+!website/assets/generated/*.svg
+!website/assets/theme/*.svg
+!website/assets/fonts/*.woff2
+!website/assets/fonts/*-OFL.txt
+!deploy/nginx.conf

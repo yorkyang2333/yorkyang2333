@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 880" preserveAspectRatio="none" fill="#f2bdc9">
+  <defs>
+    <linearGradient id="tint" x2=".4" y2="1"><stop stop-color="#ffdeb9"/><stop offset=".55" stop-color="#e087a2"/><stop offset="1" stop-color="#963e5e"/></linearGradient>
+    <g id="petal"><path d="M0 0Q7-27 24-23L22-17 30-20Q30-2 0 0" fill="url(#tint)"/><path d="M0 0Q18-9 22-17 17-6 0 0" fill="#ffe7ed" opacity=".46"/></g>
+    <path id="star" d="M0-12Q1-1 7 0 1 1 0 12-1 1-7 0-1-1 0-12"/>
+    <filter id="soft" x="-80%" y="-80%" width="250%" height="250%"><feGaussianBlur stdDeviation="2.8"/></filter>
+  </defs>
+  <g opacity=".85">
+    <use xlink:href="#petal" transform="translate(65 319) rotate(63) scale(.78)"/>
+    <use xlink:href="#petal" transform="translate(305 154) rotate(133) scale(.5 .25)"/>
+    <use xlink:href="#petal" transform="translate(510 216) rotate(192) scale(.42)"/>
+    <use xlink:href="#petal" transform="translate(765 110) rotate(82) scale(.46)"/>
+    <use xlink:href="#petal" transform="translate(793 386) rotate(-23) scale(.8 .65)"/>
+    <use xlink:href="#petal" transform="translate(701 541) rotate(152) scale(.68 .37)"/>
+    <use xlink:href="#petal" transform="translate(1315 491) rotate(-132) scale(1 .78)"/>
+    <use xlink:href="#petal" transform="translate(1237 298) rotate(14) scale(.5 .21)"/>
+    <use xlink:href="#petal" transform="translate(220 634) rotate(-154) scale(.65)"/>
+    <use xlink:href="#petal" transform="translate(1178 820) rotate(193) scale(.9 .45)"/>
+    <use xlink:href="#petal" transform="translate(1408 162) rotate(56) scale(.78 .52)"/>
+    <g filter="url(#soft)" opacity=".73">
+      <use xlink:href="#petal" transform="translate(-11 500) rotate(17) scale(1.6)"/>
+      <use xlink:href="#petal" transform="translate(584 664) rotate(79) scale(.7 .48)"/>
+      <use xlink:href="#petal" transform="translate(1427 623) rotate(179) scale(1.5)"/>
+      <use xlink:href="#petal" transform="translate(90 817) rotate(49) scale(1.1)"/>
+      <use xlink:href="#petal" transform="translate(662 303) rotate(-145) scale(.45)"/>
+    </g>
+  </g>
+  <use xlink:href="#star" transform="translate(727 233) scale(.65)"/><use xlink:href="#star" transform="translate(99 559) scale(.5)"/><use xlink:href="#star" transform="translate(1308 264) scale(.55)"/><use xlink:href="#star" transform="translate(567 493) scale(.45)"/>
+  <g opacity=".8"><circle cx="142" cy="204" r="1.4"/><circle cx="657" cy="185" r="1"/><circle cx="827" cy="135" r="1"/><circle cx="572" cy="124" r="1"/><circle cx="187" cy="590" r="1"/><circle cx="1300" cy="549" r="1.7"/><circle cx="1337" cy="353" r="1"/><circle cx="452" cy="547" r="1"/><circle cx="803" cy="521" r="1"/><circle cx="730" cy="327" r="1.2"/><circle cx="172" cy="245" r=".6"/><circle cx="1205" cy="464" r="1"/></g>
+</svg>

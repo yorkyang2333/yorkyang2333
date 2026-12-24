@@ -3,98 +3,180 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A developer dossier for yorkyang2333: AI systems, creative software, visual-novel technology, anime media, and unusual cross-platform projects.">
-  <link rel="icon" href="https://github.com/yorkyang2333.png" type="image/jpeg">
-  <title data-i18n="documentTitle.home">The Witch Trial of yorkyang2333</title>
+  <meta name="theme-color" content="#0c0b10">
+  <meta name="description" content="The dossier of yorkyang2333. Visual novel engines, anime video processing, wearable software and AI projects from Shanghai.">
+  <title data-zh="第 671 号囚犯的卷宗 · yorkyang2333">Prisoner No. 671 · yorkyang2333</title>
+  <link rel="icon" href="assets/theme/crest.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
 </head>
-<body data-page="home">
-  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="yorkyang2333 overview">
-        <span class="brand-mark" aria-hidden="true">Y</span>
-        <span class="brand-copy"><strong>yorkyang2333</strong><small data-i18n="brandRole">CREATIVE SYSTEMS / DEVELOPER DOSSIER</small></span>
-      </a>
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a class="nav-link" data-nav="home" href="index.html"><span class="nav-index">00</span><span data-i18n="nav.home">Overview</span></a>
-        <a class="nav-link" data-nav="dossier" href="dossier.html"><span class="nav-index">01</span><span data-i18n="nav.dossier">The Dossier</span></a>
-        <a class="nav-link" data-nav="investigation" href="investigation.html"><span class="nav-index">02</span><span data-i18n="nav.investigation">Projects</span></a>
-        <a class="nav-link" data-nav="ledger" href="ledger.html"><span class="nav-index">03</span><span data-i18n="nav.ledger">Activity</span></a>
-        <a class="nav-link" data-nav="verdict" href="verdict.html"><span class="nav-index">04</span><span data-i18n="nav.verdict">Contact</span></a>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 54 16">
+      <path d="M1 8h50m-10-6 10 6-10 6" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <path d="m0 8 4-2.4L8 8l-4 2.4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="advance" viewBox="0 0 38 38">
+      <path d="m19 2 10 14-10 15L9 16zM2 16h5l12 20 12-20h5" fill="none" stroke="currentColor"/>
+      <path d="m19 8 5 8-5 8-5-8z" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#dossier" data-zh="跳到个人档案">Skip to dossier</a>
+  <header id="masthead">
+    <div class="mast">
+      <a class="brand" href="#prologue" aria-label="Nº 671 · Back to the beginning" data-zh-label="Nº 671 · 返回开篇"><img src="assets/theme/crest.svg" alt="" width="42" height="48"><span>Nº 671</span></a>
+      <nav aria-label="Chapters" data-zh-label="章节">
+        <a href="#dossier" data-zh="档案">Dossier</a>
+        <a href="#projects" data-zh="证物">Evidence</a>
+        <a href="#activity" data-zh="记录">Records</a>
+        <a href="#contact" data-zh="联系">Contact</a>
       </nav>
-      <div class="header-actions">
-        <button class="language-toggle" id="language-toggle" type="button" data-language-value aria-label="Switch language">中文</button>
-        <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" data-i18n="menu">Menu</button>
-      </div>
+      <button id="language" type="button" hidden aria-label="中文 · Switch to Chinese" data-zh-label="EN · 切换到英文">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg>
+        <span data-zh="EN">中文</span>
+      </button>
     </div>
   </header>
-  <dialog class="mobile-nav" id="mobile-nav">
-    <div class="dialog-top"><span>yorkyang2333 / navigation</span><button class="dialog-close" id="nav-close" type="button" data-i18n="close">Close</button></div>
-    <nav class="mobile-nav-links" aria-label="Mobile navigation">
-      <a class="nav-link" data-nav="home" href="index.html"><span data-i18n="nav.home">Overview</span><span aria-hidden="true">↗</span></a>
-      <a class="nav-link" data-nav="dossier" href="dossier.html"><span data-i18n="nav.dossier">The Dossier</span><span aria-hidden="true">↗</span></a>
-      <a class="nav-link" data-nav="investigation" href="investigation.html"><span data-i18n="nav.investigation">Projects</span><span aria-hidden="true">↗</span></a>
-      <a class="nav-link" data-nav="ledger" href="ledger.html"><span data-i18n="nav.ledger">Activity</span><span aria-hidden="true">↗</span></a>
-      <a class="nav-link" data-nav="verdict" href="verdict.html"><span data-i18n="nav.verdict">Contact</span><span aria-hidden="true">↗</span></a>
-    </nav>
-  </dialog>
-  <main id="main">
-    <div class="page-shell">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-visual" aria-hidden="true"><img src="assets/official/witch-trial-court.jpg" alt=""></div>
-        <div class="hero-content reveal is-visible">
-          <span class="eyebrow" data-i18n="home.eyebrow">THE WITCH TRIAL OF</span>
-          <img class="hero-title-art" id="hero-title" src="assets/theme/trial-title.svg" alt="The Witch Trial of yorkyang2333" data-i18n="home.titleAlt" data-i18n-attr="alt">
-          <p class="hero-description" data-i18n="home.intro">A developer dossier for AI systems, creative software, visual-novel technology, anime media, and unusual cross-platform projects.</p>
-          <div class="hero-actions">
-            <a class="button" href="dossier.html" data-i18n="home.primaryCta">Open the dossier</a>
-            <a class="button secondary" href="investigation.html" data-i18n="home.secondaryCta">Browse investigations</a>
+
+  <main>
+    <section id="prologue" class="scene" aria-labelledby="title">
+      <div class="stage">
+        <img class="ema" src="assets/characters/ema-sakuraba.webp" fetchpriority="high" width="1184" height="781" alt="Ema Sakuraba" data-zh-alt="樱羽艾玛">
+        <div class="petals"></div>
+        <div class="opening">
+          <div class="folio">Prisoner Nº 671</div>
+          <h1 id="title">yorkyang<span>2333</span></h1>
+          <a class="browse" href="#projects"><span data-zh="查看作品">View projects</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a href="#dossier" class="dialogue" id="opening-line">
+          <span class="nameplate" data-zh="樱羽艾玛">Ema Sakuraba</span>
+          <span class="words" data-zh="……你也在找这个人吗？">…Are you looking for this person, too?</span>
+          <span class="sr-only" data-zh="翻开卷宗">Open the dossier</span>
+          <svg class="advance" aria-hidden="true"><use href="#advance"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <div class="paper">
+      <div class="pages">
+        <section id="dossier" aria-labelledby="dossier-title">
+          <div class="section-head"><span>01</span><h2 id="dossier-title" data-zh="囚犯档案">Prisoner’s dossier</h2></div>
+          <div class="identity reveal">
+            <div>
+              <div class="where" data-zh="中国 · 上海　 /　 UTC+8">Shanghai, China　 /　 UTC+8</div>
+              <h3>yorkyang2333</h3>
+              <p data-zh="我喜欢研究视觉小说是怎样运行的，也喜欢让它们在原本无法运行的设备上重新亮起来。">I like finding out how visual novels work and getting them to run on devices they were never written for.</p>
+              <p data-zh="我也做动画画质增强、可穿戴设备上的软件和多模态 AI 工具。欢迎来信聊聊你的项目。">I also work on anime video processing, wearable apps and multimodal AI. I’m open to collaborations.</p>
+            </div>
+            <div class="stamp"><span>FILE Nº 671</span><strong data-zh="调查中">Under investigation</strong><span>WITCH TRIAL</span></div>
           </div>
-          <div class="hero-meta">
-            <div class="meta-item"><span class="meta-label">01</span><span class="meta-value" data-i18n="home.metaOne">PERSONAL RECORD</span></div>
-            <div class="meta-item"><span class="meta-label">02</span><span class="meta-value" data-i18n="home.metaTwo">SHANGHAI / UTC+8</span></div>
-            <div class="meta-item"><span class="meta-label">03</span><span class="meta-value" data-i18n="home.metaThree">OPEN TO COLLABORATION</span></div>
+          <dl class="tools">
+            <div><dt data-zh="引擎与媒体">Engines &amp; media</dt><dd>C++ · Rust · Godot · Ren’Py</dd></div>
+            <div><dt data-zh="应用与 AI">Apps &amp; AI</dt><dd>Swift · Kotlin · Python</dd></div>
+            <div><dt data-zh="网页开发">Web</dt><dd>TypeScript · JavaScript · Vue</dd></div>
+          </dl>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-title">
+          <div class="section-head"><span>02</span><h2 id="projects-title" data-zh="证物调查">Evidence</h2></div>
+          <div class="exhibit reveal">
+            <a href="https://github.com/AetherKiri/Aether" class="work principal">
+              <small>Case 002</small>
+              <h3>Aether</h3>
+              <p data-zh="不同的视觉小说有各自的脚本和运行方式。Aether 把多种引擎接入 Godot，让同一款应用能在电脑和手机上运行这些作品。">Visual novels speak different scripting languages. Aether brings multiple engines into one Godot application so you can play them on desktop and mobile.</p>
+              <div class="tech">C++ · Godot 4 · Rust</div>
+              <span class="repository"><span data-zh="查看仓库">View repository</span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+            <figure class="witness hiro">
+              <img src="assets/characters/hiro-nikaido.webp" alt="" width="1184" height="781" loading="lazy">
+              <figcaption><b data-zh="二阶堂希罗">Hiro Nikaido</b><q data-zh="先看看证据吧。">Let’s see the evidence.</q></figcaption>
+            </figure>
           </div>
-        </div>
-        <a class="scroll-cue" href="#witnesses" data-i18n="shared.scroll">Scroll to continue</a>
-      </section>
+          <a href="assets/theme/aether.svg" class="plate reveal">
+            <img src="assets/theme/aether.svg" width="1120" height="336" alt="Aether runs KiriKiri2, ONScripter and Siglus scripts on computers and phones." data-zh-alt="Aether 让电脑和手机运行 KiriKiri2、ONScripter 和 Siglus 的脚本。" loading="lazy">
+            <span data-zh="查看大图 ↗">Full size ↗</span>
+          </a>
+          <div class="collection reveal">
+            <a class="work" href="https://github.com/yorkyang2333/iina-AnimeEnhancer">
+              <small>Case 003</small>
+              <img src="assets/theme/enhancer.svg" width="320" height="190" alt="" loading="lazy">
+              <h3>AnimeEnhancer <i>for IINA</i></h3>
+              <p data-zh="在 IINA 播放动画时，用 Anime4K 或 AnimeJaNai 实时放大画面、改善线条。">Upscale anime during playback in IINA with Anime4K or AnimeJaNai.</p>
+              <div class="tech">IINA · Anime4K · AnimeJaNai</div>
+              <span class="repository"><span data-zh="查看仓库">View repository</span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+            <a class="work" href="https://github.com/yorkyang2333/ClaudWecho">
+              <small>Case 001</small>
+              <img src="assets/theme/watch.svg" width="320" height="190" alt="" loading="lazy">
+              <h3>ClaudWecho</h3>
+              <p data-zh="为 Android 手表的小屏幕设计的轻量音乐客户端，抬腕就能选歌和控制播放。">A music player for Android watches, with browsing and playback controls designed for a wrist-sized screen.</p>
+              <div class="tech">Android · Kotlin</div>
+              <span class="repository"><span data-zh="查看仓库">View repository</span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+            <a class="work" href="https://github.com/yorkyang2333/illegal-parking-detection-webui">
+              <small>Case 004</small>
+              <img src="assets/theme/campus.svg" width="320" height="190" alt="" loading="lazy">
+              <h3>Multimodal Campus Vision</h3>
+              <p data-zh="在网页上查看多模态模型标出的校园违停车辆，研究车位使用情况。">A web interface for studying campus parking and reviewing vehicles flagged by multimodal models.</p>
+              <div class="tech">Web · Multimodal AI</div>
+              <span class="repository"><span data-zh="查看仓库">View repository</span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+          </div>
+        </section>
 
-      <section class="signal-strip reveal" aria-labelledby="signals-title">
-        <div class="signal-heading"><span class="eyebrow" data-i18n="home.signalsEyebrow">THE ACTIVE SIGNALS</span><h2 id="signals-title" data-i18n="home.signalsTitle">Four open threads</h2></div>
-        <div class="signal-list">
-          <a class="signal-item" href="dossier.html"><span class="signal-code">01</span><span class="signal-copy"><strong data-i18n="home.signalOne">Intelligent tools</strong><small data-i18n="home.signalOneMeta">AI / MULTIMODAL</small></span><span class="signal-arrow" aria-hidden="true">↗</span></a>
-          <a class="signal-item" href="dossier.html"><span class="signal-code">02</span><span class="signal-copy"><strong data-i18n="home.signalTwo">Creative runtimes</strong><small data-i18n="home.signalTwoMeta">CROSS-PLATFORM</small></span><span class="signal-arrow" aria-hidden="true">↗</span></a>
-          <a class="signal-item" href="investigation.html"><span class="signal-code">03</span><span class="signal-copy"><strong data-i18n="home.signalThree">Visual media</strong><small data-i18n="home.signalThreeMeta">ANIME / PLAYBACK</small></span><span class="signal-arrow" aria-hidden="true">↗</span></a>
-          <a class="signal-item" href="ledger.html"><span class="signal-code">04</span><span class="signal-copy"><strong data-i18n="home.signalFour">Public record</strong><small data-i18n="home.signalFourMeta">GITHUB / LIVE</small></span><span class="signal-arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <section class="section" id="witnesses" aria-labelledby="witnesses-title">
-        <div class="section-header reveal">
-          <div><span class="eyebrow" data-i18n="home.witnessesEyebrow">THE WITNESSES</span><h2 id="witnesses-title" data-i18n="home.witnessesTitle">Three ways of making</h2></div>
-          <p data-i18n="home.witnessesIntro">Every project begins with a point of view. These three witnesses keep the work human, rigorous, and curious.</p>
-        </div>
-        <div class="witness-grid">
-          <article class="witness-card reveal" style="--delay: 0ms"><div class="witness-image"><img src="assets/characters/ema-sakuraba.webp" alt="Ema Sakuraba"></div><div class="witness-copy"><span class="section-kicker">01 / Ema Sakuraba</span><h3 data-i18n="home.witnessOne">Empathy</h3><span class="witness-role" data-i18n="home.witnessOneRole">Read the room</span><p data-i18n="home.witnessOneBody">Interfaces should make room for people, not ask people to make room for the interface.</p></div></article>
-          <article class="witness-card reveal" style="--delay: 80ms"><div class="witness-image"><img src="assets/characters/hiro-nikaido.webp" alt="Hiro Nikaido"></div><div class="witness-copy"><span class="section-kicker">02 / Hiro Nikaido</span><h3 data-i18n="home.witnessTwo">Rigor</h3><span class="witness-role" data-i18n="home.witnessTwoRole">Follow the thread</span><p data-i18n="home.witnessTwoBody">Good systems make their assumptions visible and their failure modes recoverable.</p></div></article>
-          <article class="witness-card reveal" style="--delay: 160ms"><div class="witness-image"><img src="assets/characters/sherry-tachibana.webp" alt="Sherry Tachibana"></div><div class="witness-copy"><span class="section-kicker">03 / Sherry Tachibana</span><h3 data-i18n="home.witnessThree">Curiosity</h3><span class="witness-role" data-i18n="home.witnessThreeRole">Try the strange path</span><p data-i18n="home.witnessThreeBody">The most useful tools often begin at the edge of two disciplines.</p></div></article>
-        </div>
-      </section>
-
-      <section class="section route-section" aria-labelledby="routes-title">
-        <div class="section-header reveal"><div><span class="eyebrow" data-i18n="home.routeEyebrow">THE RECORDS</span><h2 id="routes-title" data-i18n="home.routeTitle">Choose a thread</h2></div></div>
-        <div class="route-grid">
-          <a class="route-card reveal" href="dossier.html"><span class="section-kicker">01</span><h3 data-i18n="home.routeDossier">The Prison Manor</h3><p data-i18n="home.routeDossierBody">A closer look at the person, craft, and technical instincts behind the record.</p><span class="text-link"><span data-i18n="shared.open">Open</span><span aria-hidden="true">↗</span></span></a>
-          <a class="route-card reveal" href="investigation.html" style="--delay: 60ms"><span class="section-kicker">02</span><h3 data-i18n="home.routeProjects">The Investigation</h3><p data-i18n="home.routeProjectsBody">Four case files spanning wearable media, visual novels, anime enhancement, and campus vision.</p><span class="text-link"><span data-i18n="shared.open">Open</span><span aria-hidden="true">↗</span></span></a>
-          <a class="route-card reveal" href="ledger.html" style="--delay: 120ms"><span class="section-kicker">03</span><h3 data-i18n="home.routeLedger">The Daily Record</h3><p data-i18n="home.routeLedgerBody">A live reading of public GitHub activity, refreshed when you open the ledger.</p><span class="text-link"><span data-i18n="shared.open">Open</span><span aria-hidden="true">↗</span></span></a>
-          <a class="route-card reveal" href="verdict.html" style="--delay: 180ms"><span class="section-kicker">04</span><h3 data-i18n="home.routeVerdict">The Verdict</h3><p data-i18n="home.routeVerdictBody">A direct line for thoughtful collaborations and strange, useful software.</p><span class="text-link"><span data-i18n="shared.open">Open</span><span aria-hidden="true">↗</span></span></a>
-        </div>
-      </section>
+        <section id="activity" aria-labelledby="activity-title">
+          <div class="section-head"><span>03</span><h2 id="activity-title" data-zh="每日记录">Daily records</h2></div>
+          <div class="ledger reveal">
+            <div class="log">
+              <p class="status" role="status" id="status"></p>
+              <div id="live" hidden>
+                <dl id="counts"></dl>
+                <h3 data-zh="近期活动">Recent activity</h3>
+                <ol id="events"></ol>
+                <h3 data-zh="最近更新的仓库">Recently updated</h3>
+                <ul id="repos"></ul>
+              </div>
+            </div>
+            <figure class="witness sherry">
+              <img src="assets/characters/sherry-tachibana.webp" alt="" width="1184" height="781" loading="lazy">
+              <figcaption><b data-zh="橘雪莉">Sherry Tachibana</b><q data-zh="啊，这里还有一条新线索！">Oh, another clue!</q></figcaption>
+            </figure>
+          </div>
+          <details id="appendix">
+            <summary data-zh="附录　/　GitHub 统计快照">Appendix　/　GitHub snapshots</summary>
+            <div class="charts">
+              <img src="assets/generated/profile-details.svg" alt="GitHub contribution history" data-zh-alt="GitHub 贡献记录" loading="lazy" width="700" height="200">
+              <img src="assets/generated/stats.svg" alt="GitHub statistics" data-zh-alt="GitHub 统计数据" loading="lazy" width="340" height="200">
+              <img src="assets/generated/productive-time.svg" alt="Commits by hour" data-zh-alt="各时段提交分布" loading="lazy" width="340" height="200">
+              <img src="assets/generated/repos-per-language.svg" alt="Repositories by language" data-zh-alt="仓库语言分布" loading="lazy" width="340" height="200">
+              <img src="assets/generated/most-commit-language.svg" alt="Commits by language" data-zh-alt="提交语言分布" loading="lazy" width="340" height="200">
+            </div>
+          </details>
+        </section>
+      </div>
     </div>
+    <section id="contact" class="scene" aria-labelledby="contact-title">
+      <div class="closing reveal">
+        <div class="dialogue">
+          <span class="nameplate" data-zh="樱羽艾玛">Ema Sakuraba</span>
+          <h2 class="words" id="contact-title" data-zh="找到了。要留一封信吗？">Found them. Would you like to leave a letter?</h2>
+          <svg class="advance" aria-hidden="true"><use href="#advance"/></svg>
+        </div>
+        <a class="mail" href="mailto:yorkyang2333@gmail.com">yorkyang2333@gmail.com</a>
+        <div class="social">
+          <a href="https://github.com/yorkyang2333">GitHub</a>
+          <a href="https://x.com/yorkyang2333">X</a>
+          <a href="https://www.instagram.com/yorkyang2333">Instagram</a>
+          <a href="https://www.reddit.com/user/yorkyang2333">Reddit</a>
+        </div>
+      </div>
+      <footer>
+        <a class="back" href="#prologue" data-zh="返回开篇 ↑">Back to the beginning ↑</a>
+        <p data-zh="《魔法少女魔女裁判》非官方同人主题，与原作版权方无关联。角色与原作素材归各自版权方所有。">An unofficial Magical Girl Witch Trials fan theme. No affiliation with the rights holders. Characters and game artwork belong to their respective owners.</p>
+        <p>© 2024 Re,AER LLC. / Acacia.</p>
+      </footer>
+    </section>
   </main>
-  <footer class="site-footer"><div class="page-shell footer-inner"><span class="footer-mark" data-i18n="footer.mark">Y / 2333</span><span class="footer-line" data-i18n="footer.line">A quiet record of useful, unusual software.</span><a class="footer-top" href="#main" data-i18n="footer.top">Return to top</a></div></footer>
-  <script src="content.js"></script>
-  <script src="app.js"></script>
 </body>
 </html>
